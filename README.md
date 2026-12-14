@@ -8,5 +8,5 @@ Java, Spring Boot, Spring Data JPA, PostgreSQL, Thymeleaf, Pico CSS.
 
 ## Lancer le projet en local
 1. Copier `.env.sample` en `.env` et renseigner le mot de passe de la base.
-2. Créer la base PostgreSQL `biblio_gestion`.
+2. Créer la base PostgreSQL `bibliogestion`.
 3. Lancer `mvn spring-boot:run`.

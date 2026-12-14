@@ -1,4 +1,4 @@
-package fr.cchape.biblio_gestion;
+package fr.cchape.bibliogestion;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
